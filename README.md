@@ -1,4 +1,9 @@
+Frontend at  [is-a-software/frontend-new](https://github.com/is-a-software/frontend-new).
 
+## TODO
+- [ ] connect with cloudflare api wire 
+- [ ] edit the dashboard page which says edit dns and all 
+- [ ] github auth page fix
 
 ## Prerequisites
 
